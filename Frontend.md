@@ -14,7 +14,7 @@ The routing part confused me the most. It took me some time to realize that SPA 
 
 ### State management
 
-I use Pinia, the successor of Vuex, for state management. I didn't use it to the full extent, but only to maintain global variables.
+I use Pinia, the successor of Vuex, for state management. I didn't use it to the fullest extent, but only to maintain global variables.
 
 ## Integrating Vue with Flask
 
