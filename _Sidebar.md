@@ -1,4 +1,4 @@
-# [[Introduction]]
+# [[Home]]
 
 - [[Run it by yourself]]
 
