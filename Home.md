@@ -1,1 +1,3 @@
-Welcome to the LF2 wiki!
+# LF2 - Your Classroom Monitor
+
+[Prepare the environment](Prepare the environment)
