@@ -1,7 +1,8 @@
 # [[Home]]
 
-- [[Introduction]]
-- [[Run it by yourself]]
+# [[Introduction]]
+
+- [[Features]]
 
 # [[Run it by yourself]]
 
