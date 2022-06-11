@@ -11,3 +11,9 @@
 - [[Deploy the webapp to AWS Elastic Beanstalk]]
 
 # [[Development]]
+
+- [[Frontend]]
+- [[Backend]]
+- [[Infrastructure and CICD]]
+- [[Face recognition]]
+- [[Emotion recognition]]
