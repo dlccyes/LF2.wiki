@@ -20,7 +20,7 @@ At the start of a class, each student's student id card will be scanned, and 2 p
 
 Teachers can use the web dashboard, written in Vue & Flask, to check out the overall attendance, each specific student's attendance record, and even the general vibe of the classroom!
 
-## Tech Stack
+### Tech Stack
 
 - Web: Flask & Vue
 - Web hosting: AWS EC2 (with Elastic Beanstalk)
