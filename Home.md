@@ -1,4 +1,4 @@
-# LF2 - Your Classroom Monitor
+**LF2 - Your Classroom Monitor**
 
 Table of contentents
 
