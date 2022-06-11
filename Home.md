@@ -1,6 +1,3 @@
 **LF2 - Your Classroom Monitor**
 
-Table of contents
-
-- [[Run it by yourself | Run it by yourself]]
-
+Welcome to the wiki! Check out the sidebar to go to your desired section. If you don't know what is this, see [[Introduction]].
