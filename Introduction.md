@@ -30,7 +30,7 @@ Teachers can use the web dashboard, written in Vue & Flask, to check out the ove
 
 ### System Architecture
 
-![](https://i.imgur.com/MZxVNtl.png)
+![image](https://user-images.githubusercontent.com/32875990/173191876-3507e7af-45ea-43cc-99de-590827c723fd.png)
 
 ### Features
 
