@@ -14,6 +14,12 @@ The program on Jetson Nano will take a shot periodically, do face & emotion reco
 
 For the courses that require attendance record, teachers will have to spend 5 minutes or more doing roll calls at the start of each class, which is a huge waste of time. After learning the power of Jetson Nano, we came up with an idea: why not let this tiny device take care of the boring routing, and let the teachers focus on teaching?
 
+## Implementation
+
+At the start of a class, each student's student id card will be scanned, and 2 photos will be taken: one with mask and one without mask. During the class, Jetson Nano will take a shot of the classroom periodically, do face & emotion recognition, and send the results to the cloud database.
+
+Teachers can use the web dashboard, written in Vue & Flask, to check out the overall attendance, each specific student's attendance record, and even the general vibe of the classroom!
+
 ## Features
 
 See [[Features]]
