@@ -29,4 +29,20 @@ eb create <something>-env
 
 You can supply other details as well, domain name for example. See <https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb3-create.html>.
 
+Your codes will be deployed during this step.
+
 ### With Console
+
+Go the console -> Create a new environment -> fill in the blanks
+
+## Deploy
+
+When you want to deploy again, do
+
+```
+eb deploy
+```
+
+## Troubleshooting
+
+If your app doesn't work after deploying to the env, go to eb console (web UI) -> your environment -> Configuration -> Software -> Edit -> WSGIPath and make sure the value is `application`.
