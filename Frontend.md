@@ -18,4 +18,4 @@ I use Pinia, the successor of Vuex, for state management. I didn't use it to the
 
 ## Integrating Vue with Flask
 
-I;ve thought of deploying the frontend and the backend separately, but I end up merging them for convenience. In Flask, I route the root `/` to Vue's compiled `dist/index.html`, which is built during deployment, and let Vue handle the rest of the routing.
+I've thought of deploying the frontend and the backend separately, but I end up merging them for convenience. In Flask, I route the root `/` to Vue's compiled `dist/index.html`, which is built during deployment, and let Vue handle the rest of the routing.
