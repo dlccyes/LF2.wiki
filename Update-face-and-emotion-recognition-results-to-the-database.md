@@ -1,9 +1,3 @@
-## Download the codes
-
-```
-git clone https://github.io/dlccyes/LF2.git
-```
-
 ## Prepare the environment
 
 See [[Prepare the environment | Prepare the environment]] (but skip the Node part)
