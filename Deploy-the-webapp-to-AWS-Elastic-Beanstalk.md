@@ -1,5 +1,9 @@
 ## Download the codes
 
+```
+git clone https://github.io/dlccyes/LF2.git
+```
+
 ## Setup AWS
 
 1. Register an account, download AWS CLI and configure it.
