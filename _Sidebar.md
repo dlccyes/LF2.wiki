@@ -15,6 +15,7 @@
 
 - [[Frontend]]
 - [[Backend]]
+- [[Database]]
 - [[Infrastructure and CICD]]
 - [[Face recognition]]
 - [[Emotion recognition]]
