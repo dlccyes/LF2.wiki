@@ -7,7 +7,7 @@
 # [[Run it by yourself]]
 
 - [[Prepare the environment]]
-- [[Update students or face and emotion recognition results to the database]]
+- [[Update data to the database]]
 - [[Run the webapp locally]]
 - [[Deploy the webapp to AWS Elastic Beanstalk]]
 
