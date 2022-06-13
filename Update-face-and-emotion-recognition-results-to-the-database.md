@@ -24,6 +24,6 @@ Sample input: `{'B08901000':1, 'B08901002':0, 'B08901001':1}`.
 
 ### log_student
 
-The input for `log_emotion` is an array. Each element is an unique student ID. Set `recreate` to True if you want to delete the previous record before adding.
+The input for `log_student` is an array. Each element is an unique student ID. Set `recreate` to True if you want to delete the previous record before adding.
 
 Sample input: `['B08901000', 'B08901011', 'B08901012', 'B08901013', 'B08901014', 'B07901111']`
