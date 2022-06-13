@@ -4,11 +4,11 @@ See [[Prepare the environment | Prepare the environment]] (but skip the Node par
 
 ## Update database with your data
 
-The functions for updating data is in [`jetson-nano/update_db.py`](jetson-nano/update_db.py). 
+The functions for updating data is in `jetson-nano/update_db.py`. 
 
 So you can put the face or emotion recognition code in `jetson-nano` and `import update_db.py` to use it.
 
-There are 3 functions in it. Please refer to [`jetson-nano/generate_data.py`](jetson-nano/generate_data.py) for sample usage.
+There are 3 functions in it. Please refer to `jetson-nano/generate_data.py` for sample usage.
 
 ### log_emotion
 
