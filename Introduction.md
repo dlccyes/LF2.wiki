@@ -26,7 +26,7 @@ Teachers can use the web dashboard, written in Vue & Flask, to check out the ove
 - Web hosting: AWS EC2 (with Elastic Beanstalk)
 - Database: AWS DynamoDB
 - Live Capuring: Jetson Nano
-- Face & Emotion Recognition: PyTorch
+- Face & Emotion Recognition: AWS Rekognition
 
 ### System Architecture
 
