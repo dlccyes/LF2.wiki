@@ -1,3 +1,3 @@
-The backend & frontend is deployed to AWS EC2 with Elastic Beanstalk, which handles all kinds of complicated things, including capacity provisioning, load balancing, auto-scaling, application health monitoring etc. 
+The backend & frontend is deployed to AWS EC2 with [Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/), which handles all kinds of complicated things, including capacity provisioning, load balancing, auto-scaling, application health monitoring etc. 
 
 We use Github Action to automate the process. When a new commit is pushed to the master branch and the specified files or directories are changed, a CICD procecss will be triggered. First, it will install the node dependencies and build the Vue app. Next, the specified files and directories will be zipped and uploaded to S3 bucket. Finally, a new  Elastic Beanstalk app version will be created with the zip file from S3 bucket and the environment will be updated.
