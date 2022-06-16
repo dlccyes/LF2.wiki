@@ -1,3 +1,7 @@
+## Face Recognition
+
+![](https://i.imgur.com/7W5aEJm.png)
+
 ## Emotion Recognition
 
 ![](https://i.imgur.com/GSGXw4c.png)
@@ -12,10 +16,6 @@
 - disgust
 - contempt
 - anger
-
-## Face Recognition
-
-![](https://i.imgur.com/7W5aEJm.png)
 
 ## Frontend Dashboard
 
@@ -38,6 +38,10 @@ You can see the last recorded attendance as well as the attendance vs. time char
 **Emotion**
 
 You can see the positivity of the classroom over time as well as the emotion cloud to get an idea of the general vibe of the classroom in the scope of time you selected.
+
+**Leaderboard**
+
+The attendance rank of students over the specified time.
 
 **Specific students**
 
