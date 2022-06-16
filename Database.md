@@ -10,8 +10,8 @@ Record the student ID of all students in the class.
 
 **Format**
 
-- 'student_id'
-  - <student_id>
+- `'student_id'`
+  - `<student_id>`
 
 ### attendance_t
 
@@ -19,10 +19,10 @@ Record the face detected.
 
 **Format**
 
-- 'student_id'
-  - {<student_id>:<masked or not (0/1)>, ...}
-- 'log_time'
-  - <iso format date>
+- `'student_id'`
+  - `{<student_id>:<masked or not (0/1)>, ...}`
+- `'log_time'`
+  - `<iso format date>`
 
 
 ### emotion_t
@@ -31,7 +31,7 @@ Record the emotion detected
 
 **Format**
 
-- 'emotions'
-  - [[<emotion>, <confidence>], ...]
-- 'log_time'
-  - <iso format date>
+- `'emotions'`
+  - `[[<emotion>, <confidence>], ...]`
+- `'log_time'`
+  - `<iso format date>`
