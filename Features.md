@@ -41,7 +41,7 @@ You can see the positivity of the classroom over time as well as the emotion clo
 
 **Leaderboard**
 
-The attendance rank of students over the specified time.
+The attendance rank of students over the specified time range.
 
 **Specific students**
 
