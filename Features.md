@@ -45,6 +45,6 @@ The attendance rank of students over the specified time range.
 
 **Specific students**
 
-Apart from seeing the overall condition of the classroom, you can also head to each student's page to see their attendance record.
+Apart from seeing the overall condition of the classroom, you can also head to each student's page to see their attendance record. It also shows if the student is wearing a mask or not.
 
 ![](https://i.imgur.com/yXz8QOK.png)
