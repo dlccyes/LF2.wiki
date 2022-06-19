@@ -11,4 +11,4 @@ After a long search, we found a [project](https://github.com/chandrikadeb7/Face-
 In conclusion, in order to implement the application of face recognition, we combine the face detection model of this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) with the face comparison model of the ```face_recognition```.
 
 # Mask Detection
-We use the model in this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github to implement mask detection. When we use it, the main problem we encounter is that it use Tensorflow-gpu as default, but Jetson Nano's GPU memory is not enough to run it. 
+We use the model in this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github to implement mask detection. When we use it, the main problem we encounter is that it use Tensorflow-gpu as default, but Jetson Nano's GPU memory is not enough to run it. We originally planned to give up the function of mask detection. Fortunately, after some exploration, we found that this problem can be solved as long as the os is limited to only the CPU.
