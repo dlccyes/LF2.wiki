@@ -7,5 +7,7 @@ At the beginning, we tried to use the well-known open source package ```face_rec
 
 After a long search, we found a [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github. The face detection in it works well even when wearing a mask, and the speed is not slow. At this point, the face detection problem is solved, but we still have the face recognition problem to deal with. Fortunately, the ```face_recognition``` package can still compare the similarity of the faces of two photos even if the face cannot be detected by it, and the speed is quite fast.
 
+In conclusion, in order to implement the application of face recognition, we combine the face detection model of this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) with the face comparison model of the ```face_recognition```.
+
 # Face Detection
 # Face Comparison
