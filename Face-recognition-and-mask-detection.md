@@ -1,3 +1,4 @@
+# Face recognition
 Our goal is to implement face recognition on Jetson Nano. Our main considerations are:
 - The model should be small enough to run on Jetson Nano.
 - The operation speed should be fast and the delay should be low.
@@ -9,5 +10,4 @@ After a long search, we found a [project](https://github.com/chandrikadeb7/Face-
 
 In conclusion, in order to implement the application of face recognition, we combine the face detection model of this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) with the face comparison model of the ```face_recognition```.
 
-# Face Detection
-# Face Comparison
+# Mask Detection
