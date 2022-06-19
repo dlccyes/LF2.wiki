@@ -11,3 +11,4 @@ After a long search, we found a [project](https://github.com/chandrikadeb7/Face-
 In conclusion, in order to implement the application of face recognition, we combine the face detection model of this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) with the face comparison model of the ```face_recognition```.
 
 # Mask Detection
+We use the model in this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github to implement mask detection.
