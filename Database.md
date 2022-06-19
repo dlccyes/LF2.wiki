@@ -1,6 +1,6 @@
 ## Choosing AWS DynamoDB
 
-First, AWS DynammoDB is free as long as the read/write per second is below a threshold. Second it is NoSQL, meaning it's very flexible and that you won't have to do migration when you changed the format of the data stored. 
+Why do we choose AWS DynamoDB? First, AWS DynammoDB is free as long as the read/write per second is below a threshold. Second, it is NoSQL, meaning it's very flexible and that you won't have to do migration when you changed the format of the data stored. 
 
 ## Tables
 
