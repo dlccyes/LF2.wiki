@@ -11,4 +11,4 @@ After a long search, we found a [project](https://github.com/chandrikadeb7/Face-
 In conclusion, in order to implement the application of face recognition, we combine the face detection model of this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) with the face comparison model of the ```face_recognition```.
 
 # Mask Detection
-We use the model in this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github to implement mask detection.
+We use the model in this [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github to implement mask detection. When we use it, the main problem we encounter is that it needs to use Tensorflow instead of Tensorflow Lite, so we need to install Tensorflow on Jetson Nano which caused quite a few problems and took some time to solve.
