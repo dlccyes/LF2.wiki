@@ -5,7 +5,7 @@ Our goal is to implement face recognition on Jetson Nano. Our main consideration
 
 At the beginning, we tried to use the well-known open source package ```face_recongnition```. This package has many users and discussions and can also be installed on Jetson-Nano. However, after we used it, we found that it ran very lag on the Jetson Nano, and it couldn't detect faces with masks. Therefore, we switched to using ```Mediapipe```, although the speed improved a lot, but it still couldn't detects faces with masks.
 
-After a long search, we found a [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github. The face detection in it works well even when wearing a mask, and the speed is not slow. At this point, the face detection problem is solved, but we still have the face recognition problem to deal with. Fortunately, the ```face_recognition``` package can still compare the similarity of the faces of two photos even if the face cannot be recognized, and the speed is quite fast.
+After a long search, we found a [project](https://github.com/chandrikadeb7/Face-Mask-Detection) on Github. The face detection in it works well even when wearing a mask, and the speed is not slow. At this point, the face detection problem is solved, but we still have the face recognition problem to deal with. Fortunately, the ```face_recognition``` package can still compare the similarity of the faces of two photos even if the face cannot be detected by it, and the speed is quite fast.
 
 # Face Detection
 # Face Comparison
