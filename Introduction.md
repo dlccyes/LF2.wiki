@@ -12,7 +12,7 @@ The program on Jetson Nano will take a shot periodically, do face & emotion reco
 
 ## Motivation
 
-For the courses that require attendance record, teachers will have to spend 5 minutes or more doing roll calls at the start of each class, which is a huge waste of time. After learning the power of Jetson Nano, we came up with an idea: why not let this tiny device take care of the boring routing, and let the teachers focus on teaching?
+For the courses that require attendance record, teachers will have to spend 5 minutes or more doing roll calls at the start of each class, which is a huge waste of time. After learning the power of Jetson Nano, we came up with an idea: why not let this tiny device take care of the boring routine, and let the teachers focus on teaching?
 
 ## Implementation
 
