@@ -1,7 +1,6 @@
 ## See it in action!  
 
 - <http://lf2-classroom-monitor.us-east-2.elasticbeanstalk.com/>
-- <http://flask-env.eba-ts5yjdi9.us-east-2.elasticbeanstalk.com/> (backup)
 - <https://classroom-helper-lf2.herokuapp.com/> (Heroku backup)
 
 ## What is this?
@@ -30,7 +29,7 @@ Teachers can use the web dashboard, written in Vue & Flask, to check out the ove
 
 ### System Architecture
 
-![image](https://user-images.githubusercontent.com/32875990/173191876-3507e7af-45ea-43cc-99de-590827c723fd.png)
+![image](https://user-images.githubusercontent.com/32875990/174553165-e4278640-0a50-49bb-acbc-a79be4d5a532.png)
 
 ### Features
 
